@@ -1,0 +1,9 @@
+.git/
+.github/
+.gitignore
+.gitattributes
+.assetsignore
+wrangler.jsonc
+README.md
+node_modules/
+.env*
